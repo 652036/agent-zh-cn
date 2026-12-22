@@ -15,7 +15,7 @@ import time
 from dataclasses import dataclass
 from pathlib import Path
 
-VERSION = "2.1.0"
+VERSION = "2.2.0"
 HERE = Path(__file__).resolve().parent
 PROFILES = json.loads((HERE / "src/apps.json").read_text(encoding="utf-8"))
 DICT_SRC = HERE / "agent-zh.js"
